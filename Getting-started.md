@@ -4,6 +4,7 @@
 * [Installation with maven](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#installation-with-maven)
     + [Maven repository](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#maven-repository)
     + [Maven dependency](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#maven-dependency)
+* [How to use](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#how-to-use)
 
 # Installation with maven
 
@@ -29,3 +30,13 @@
     <version>${jeasyrules-core.version}</version>
 </dependency>
 ```
+
+# How to use
+
+A CSV file can contains 3 types of columns:
+* The predicates (which begins with P_) with 3 possible values:
+** 1 : true
+** 0 : false
+** empty: to ignore
+* The decisions (which begins with D_) : returned values from a set of predicates
+* The validation rules (which begins with V_) : rules which take a value object and ruleStorage as parameter and which return true or false
