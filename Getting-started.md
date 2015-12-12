@@ -7,6 +7,7 @@
 * [How to use](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#how-to-use)
     + [The CSV format of file](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#the-csv-format-of-file)
     + [Loading CSV file as a decision table](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#loading-csv-file-as-a-decision-table)
+    + [Getting decisions from predicate](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#getting-decisions-from-predicate)
 
 # Installation with maven
 
