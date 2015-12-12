@@ -5,8 +5,8 @@
     + [Maven repository](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#maven-repository)
     + [Maven dependency](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#maven-dependency)
 * [How to use](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#how-to-use)
-    + [The CSV format of file]()
-    + [Loading CSV file as a decision table]()
+    + [The CSV format of file](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#the-csv-format-of-file)
+    + [Loading CSV file as a decision table](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#loading-csv-file-as-a-decision-table)
 
 # Installation with maven
 
