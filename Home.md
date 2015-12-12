@@ -7,7 +7,7 @@
 
 # Overview
 
-JEasyRules is a Java simple rules engine API. 
+JEasyRules is a Java simple ligthweight rules engine API. 
 
 This API can be used in order to:
 * loading decision table from CSV files ;
