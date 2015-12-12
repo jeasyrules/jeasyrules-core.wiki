@@ -79,4 +79,21 @@ public class ExampleDecisionTableLoader extends AbstractCSVDecisionLoader<Exampl
 }
 ```
 
-Note: by default, the CSV row separator is ';' but you can specify another with an optional second parameter of `load` method.
+Note: by default, the CSV row separator is `;` but you can specify another with an optional second parameter of `load` method.
+
+## Getting decisions from predicate
+
+```java
+import static org.jeasyrules.core.decisiontable.DecisionConstants.V_FALSE;
+
+// ...
+
+// This is an example of initializing a data table loader, but it's better to use a factory or a bean singleton with an IoC framework
+dtLoader = new ExampleDecisionTableLoader();
+
+// ...
+
+Map<String, String> predicates = new HashMap<String, String>();
+predicates.put("P_COND", V_FALSE);
+List<DecisionResult> decisions = dtLoader.getDecisionTable().getDecisions(predicates, exampleVO, null);
+```
