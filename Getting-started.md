@@ -7,7 +7,7 @@
 * [How to use](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#how-to-use)
     + [The CSV format of file](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#the-csv-format-of-file)
     + [Loading CSV file as a decision table](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#loading-csv-file-as-a-decision-table)
-    + [Getting decisions from predicate](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#getting-decisions-from-predicate)
+    + [Getting decisions from predicates](https://github.com/jeasyrules/jeasyrules-core/wiki/Getting-started#getting-decisions-from-predicates)
 
 # Installation with maven
 
@@ -82,7 +82,7 @@ public class ExampleDecisionTableLoader extends AbstractCSVDecisionLoader<Exampl
 
 Note: by default, the CSV row separator is `;` but you can specify another with an optional second parameter of `load` method.
 
-## Getting decisions from predicate
+## Getting decisions from predicates
 
 ```java
 import static org.jeasyrules.core.decisiontable.DecisionConstants.V_FALSE;
