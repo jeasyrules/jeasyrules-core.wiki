@@ -90,6 +90,6 @@ dtLoader = new ExampleDecisionTableLoader();
 
 // ...
 
-Predicates predicates = Predicates.newInstance().addFalse("P_COND");
+Predicates predicates = Predicates.newInstance().addFalse("P_COND").addTrue("P_USERCASE1", "P_USERCASE2");
 List<DecisionResult> decisions = dtLoader.getDecisionTable().getDecisions(predicates, exampleVO, null);
 ```
