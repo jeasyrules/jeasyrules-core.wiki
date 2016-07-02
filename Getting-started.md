@@ -85,16 +85,11 @@ Note: by default, the CSV row separator is `;` but you can specify another with 
 ## Getting decisions from predicates
 
 ```java
-import static org.jeasyrules.core.decisiontable.DecisionConstants.V_FALSE;
-
-// ...
-
 // This is an example of initializing a data table loader, but it's better to use a factory or a bean singleton with an IoC framework
 dtLoader = new ExampleDecisionTableLoader();
 
 // ...
 
-Map<String, String> predicates = new HashMap<String, String>();
-predicates.put("P_COND", V_FALSE);
+Predicates predicates = Predicates.newInstance().addFalse("P_COND");
 List<DecisionResult> decisions = dtLoader.getDecisionTable().getDecisions(predicates, exampleVO, null);
 ```
